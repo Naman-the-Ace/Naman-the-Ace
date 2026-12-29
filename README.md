@@ -19,7 +19,7 @@ I'm a final-year B.Tech student at **LNMIIT Jaipur**, passionate about building 
 - 🤖 Building with **LLMs, Agentic AI, RAG, embeddings, vector search, and MCP**.
 - ⚙️ Developing backend services and APIs using **Python, FastAPI, Java, and Spring Boot**.
 - 🧠 Exploring **AI agent memory, distributed systems, and system design**.
-- 🏆 **LeetCode Guardian** (peak rating: 2163) and **Codeforces Specialist**.
+- 🏆 **LeetCode Guardian** (peak rating: 2170) and **Codeforces Specialist**.
 - 💡 Solved **2,000+ algorithmic problems** across competitive programming platforms.
 - 🌱 Always learning, building, and contributing to meaningful engineering projects.
 
